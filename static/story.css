@@ -1,0 +1,17 @@
+.story-page .hero-copy,
+.story-page .insight,
+.story-page .below,
+.story-page .quote {
+  overflow-wrap: anywhere;
+}
+.story-page .plan > div {min-width:0}
+.story-page .below {display:block;line-height:1.7}
+.story-page .below .ico {vertical-align:middle;margin-right:5px}
+.story-page #story-count {display:block;margin-top:6px}
+.story-analysis-actions {display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.story-combine {display:flex;align-items:center;gap:6px;margin-top:10px}
+.story-page label[for="story-plan"] {display:block;margin-bottom:7px}
+.story-page #story-plan {margin:12px 0}
+.story-page .analysis-layout .orb {animation:story-breathe 3s ease-in-out infinite alternate}
+@keyframes story-breathe {from{transform:scale(.97)}to{transform:scale(1.03)}}
+@media(prefers-reduced-motion:reduce){.story-page .analysis-layout .orb{animation:none}}
